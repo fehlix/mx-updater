@@ -1,0 +1,59 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Fri, 18 Dec 2026 13:58:40 -0500
+Binary: mx-updater
+Source: mx-updater
+Architecture: all source
+Version: 26.12.01mx25
+Distribution: mx
+Urgency: medium
+Maintainer: fehlix <fehlix@mxlinux.org>
+Changed-By: fehlix <fehlix@mxlinux.org>
+Description: 
+ mx-updater - tray applet to notify of system and application updates
+Changes:
+ mx-updater (26.12.01mx25) mx; urgency=medium
+ .
+   * Log viewers (auto-update logs): reworked, start at the latest
+     run, clearer layout, less in secure mode, use pkexec only when
+     the logs are not readable.
+   * Find the login user also in xrdp sessions, so the user's
+     settings (e.g. basic upgrade) are used.
+   * polkit: upgrades in inactive sessions (e.g. xrdp) and log
+     viewers in remote and inactive sessions with admin password;
+     log viewer prompts show the log viewer name.
+Original-Maintainer: Kent Mathern <maintainer@mepiscommunity.org>
+Checksums-Sha1: 
+ c774f666a85018f57bb23309cbb71e0b1fea0a45 1596 mx-updater_26.12.01mx25.dsc
+ 7830b808828c788b09fffb03941e52bea20a90c4 183420 mx-updater_26.12.01mx25.tar.xz
+ 9ec80fe6a82e18ddbb3f575ebf702af250cfa9fd 377588 mx-updater_26.12.01mx25_all.deb
+ 4343c5cf244d1c65942a4fc5685f7a1d9a38e474 7584 mx-updater_26.12.01mx25_amd64.buildinfo
+Checksums-Sha256: 
+ 615b3cb542799a24ec26ecab366a82c7a03db133ff00c5045ec3cdc1f14d22ae 1596 mx-updater_26.12.01mx25.dsc
+ 512a6dd2d067512d865e2ab1583d950fe30b19db7883378a1050aef110450969 183420 mx-updater_26.12.01mx25.tar.xz
+ f87f7c4d2e049500ed42039c3bd6bb3f5c01033c0cd26aad0242fb0bc7a290ad 377588 mx-updater_26.12.01mx25_all.deb
+ e445f2dfe13ce58ea298240731845d32ddf9006dd97aa943fb0d16e36c4df596 7584 mx-updater_26.12.01mx25_amd64.buildinfo
+Files: 
+ 8c134bf9a01d8d97ec55df4c3d935030 1596 admin optional mx-updater_26.12.01mx25.dsc
+ bc749a38160a8a9f7a17e8c081f3701b 183420 admin optional mx-updater_26.12.01mx25.tar.xz
+ 4415949a37fda0b5fb751b19ea6cba63 377588 admin optional mx-updater_26.12.01mx25_all.deb
+ 4e425f8567594da0ea466694e28a331f 7584 admin optional mx-updater_26.12.01mx25_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEgRnC8/wKXRM2S0xLL1ePG6ydm+kFAmsllx0ACgkQL1ePG6yd
+m+nm6A/7BxDYrA29MPXP7h7dAvEVZyyrRII98wObQKIFHDYaj0yUJcqPIEHMceYH
+s3kALelgmhyMRMeyNoTbiUe4egCLUaOZPMSPqrvOkMyN9WtQXRohrnhDFfzRakzj
+/z78m+fbmuGVfGr6CqUxjChya8eJ3gt/TVCU9jDGrlK8zo4AXvdWFmS4JXsV0ifM
+BMf5NQqUQCqA++L1U2+8XxLYF2QrdGg9zDpLZ2RK53pDJGuZ3V2Ayiog8G3npnOE
+OEfYjrWH0Mtyca/WUO2rBdyCdhC76lw2uqrB52LB0ElsvctKuyhGJA09DCqxyeUY
+FxYYHEBl+HV/UttLPo8/OnAT0OCZ2Nk0pT5XUa/cFsijbr6NfxVzF5Sns++0aIB2
+BcPXEM84cTmNY17eUDNk52MXOeJ9DEYtIWGBfqeVm0UQBC9kVAl7ByOpJWLfmUI+
+4WDPwtA3yI/3Thoizzx2RXesnzTC/MSrb7LzmPXjYv3u2p4OUULu0N5xxz92pWxA
+2CzeI8MBPHUbC9XdGZvsyNWmZ6PGbTJP8QojobeyMStsd95sDgXc4EeYkH9+oaNQ
+ekDSkp7IsaaGflZu/fociLQZoPSbw4jZE3oKAauccWhC+gNbkX3iWqfhiPaeElKD
+XER8f2KIDFZpolPuDWRwoMVk7hYJDeiBCb0HEbUNvXkfMmmY/kI=
+=avmu
+-----END PGP SIGNATURE-----
